@@ -172,10 +172,9 @@ export default function HomePage() {
               <div className="company-info">
 
                 <h3><strong>Текущая позиция</strong></h3>
-                <p><strong>Компания:</strong> Деловые Решения и Технологии (ранее Deloitte CIS), 2023 - по н/в</p>
-                <p><strong>Позиция:</strong> Менеджер, глава Группы информационного дизайна</p>
-                <p><strong>Департамент:</strong> Финансовое консультирование</p>
-
+                <p><strong>Компания:</strong> ПАО Сбербанк, 2026 - по н/в</p>
+                <p><strong>Позиция:</strong> Дизайнер презентаций в штабе</p>
+                
               </div>
 
               <div className="company-links">
@@ -192,6 +191,13 @@ export default function HomePage() {
                   target="_blank"
                 >
                   Behance
+                </a>
+
+                <a
+                  href="https://github.com/isk06"
+                  target="_blank"
+                >
+                  GitHub
                 </a>
 
               </div>
