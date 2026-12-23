@@ -34,7 +34,7 @@ export default function HomePage() {
 
   const pdfFiles: PdfData[] = [
     { file: "/pdfs/J.P.Morgan_SCR_storytelling.pdf", cover: "/pdf-covers/J.P.Morgan_SCR_storytelling.png", title: "J.P.Morgan - SCR storytelling" },
-    { file: "/pdfs/IDAIreland.pdf", cover: "/pdf-covers/IDAIreland.jpg", title: "IDA Ireland" },
+    { file: "/pdfs/IDAIreland.pdf", cover: "/pdf-covers/Ireland.jpg", title: "IDA Ireland" },
     { file: "/pdfs/Alix.pdf", cover: "/pdf-covers/Alix.jpg", title: "Alix - презентация для инвесторов" },
     { file: "/pdfs/Portfolio_I.Daraev_2025.pdf", cover: "/pdf-covers/Portfolio_I.Daraev_2025.jpg", title: "Мое портфолио" },
     { file: "/pdfs/Airbus.pdf", cover: "/pdf-covers/Airbus.png", title: "Airbus" },
